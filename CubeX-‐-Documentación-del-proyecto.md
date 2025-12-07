@@ -1,4 +1,3 @@
-# CubeX - Documentación del proyecto
 <img align="right" style="margin-left:10px;" height="240" alt="bannerCubeX" src="https://github.com/user-attachments/assets/e38d8822-ce27-4d26-ade0-925d830965b7" />
 
 Bienvenido a la Wiki oficial de **CubeX**, una aplicación desarrollada para ayudar a speedcubers en todos los niveles en su progreso, desde sus primeras resoluciones hasta la optimización avanzada de métodos como CFOP reducido, avanzado o diferentes cubos.
@@ -8,7 +7,7 @@ Puedes usar esta Wiki como guía de referencia tanto si quieres comprender la ar
 
 <BR>
 
-## Objetivo general de la aplicación
+# Objetivo general de la aplicación
 **CubeX** nace con la intención de ofrecer un espacio completo para que cualquier speedcuber pueda registrar, analizar y mejorar sus tiempos de resolución.
 La aplicación combina herramientas de entrenamiento, estadísticas avanzadas y opciones de personalización que permiten adaptar la experiencia a todo tipo de usuarios.
 
@@ -29,41 +28,41 @@ Todo ello se complementa con elementos de diseño y usabilidad pensados para mej
   </tr>
 </table>
 
-## Funcionalidades principales
+# Funcionalidades principales
 La aplicación incluye una serie de características diseñadas para cubrir las necesidades habituales en el entrenamiento de speedcubing:
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Gestión y análisis de tiempos**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Gestión y análisis de tiempos**
    - Añadir, editar o eliminar tiempos.
    - Aplicar penalizaciones personalizadas (+2, DNF, sin penalización).
    - Búsqueda filtrada por comentarios o por tiempo.
 
 <img align="right" style="margin-left:10px;" height="440" alt="statisticsScreen" src="https://github.com/user-attachments/assets/d80cc44d-4bf3-47f1-81bc-b1f6279fd4ce"/>
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Scrambles**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Scrambles**
    - Generación de scrambles adaptados al tipo de cubo seleccionado (3×3, Skewb, Megaminx, etc.).
    - Añadir scrambles personalizados.
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Sesiones y tipos de cubo**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Sesiones y tipos de cubo**
    - Creación y administración de sesiones y tipos de cubos.
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Estadísticas visuales**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Estadísticas visuales**
    - Cálculo de PB, medias y gráficas.
    - Información detallada por sesión y por tipo de cubo.
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Exportación y compartir**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Exportación y compartir**
    - Exportación en PDF de los tiempos de una sesión.
    - Opción para compartir los tiempos directamente desde la aplicación.
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Gestión de usuarios**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Gestión de usuarios**
    - Registro y acceso con verificación por correo electrónico.
    - Perfil personalizable: nombre, avatar, preferencias de idioma, etc.
 
-#### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Opciones avanzadas**
+### <img width="20" src="https://github.com/estelaV9/TFG_CubeX/blob/master/assets/app_logo.png"/> **Opciones avanzadas**
    - Sonidos y vibraciones configurables.
    - Temporizador con inspección.
    - Diferentes notificaciones.
 
-## Tecnologías
+# Tecnologías
 El proyecto integra varias herramientas y servicios:
 - **<img src="https://github.com/estelaV9/estelaV9/blob/main/Image/imagesProgrammingLanguages/flutter_logo.png" alt="LogoFlutter" width="15"/> Flutter y <img src="https://github.com/estelaV9/estelaV9/blob/main/Image/imagesProgrammingLanguages/dart_logo.png" alt="LogoDart" width="15"/> dart** - plataforma principal para el desarrollo multiplataforma (Android, iOS, Windows, macOS y Linux).
 - **<img src="https://github.com/estelaV9/estelaV9/blob/main/Image/imagesProgrammingLanguages/supabase_logo.png" alt="LogoSupabase" width="15"/> Supabase** - backend externo encargado de la base de datos, autenticación y almacenamiento de archivos.
@@ -72,10 +71,10 @@ El proyecto integra varias herramientas y servicios:
 - **<img alt="LogoIntelliJ" width="15" src="https://img.icons8.com/?size=256&id=F7REdHlg6KJX&format=png"> IntelliJ IDEA** - entorno de desarrollo principal.
 
 
-## Estado actual del proyecto
+# Estado actual del proyecto
 El desarrollo de **CubeX** continúa activo y actualmente se está trabajando en una de las ampliaciones más importantes hasta el momento:
 
-### Sistema de aprendizaje guiado (“Learn Guide”)
+## Sistema de aprendizaje guiado (“Learn Guide”)
 Esta nueva funcionalidad permitirá al usuario elegir un tipo de cubo desde un carrusel y seleccionar uno de los métodos disponibles para visualizar un tutorial completo dividido en pasos.
 Dentro de cada paso se incluirá:
 - una explicación detallada.
@@ -88,7 +87,7 @@ En métodos como Fridrich (CFOP), durante las fases de OLL y PLL, se mostrará c
 - el algoritmo correspondiente.
 - y accesos a la siguiente tarjeta/caso.
 
-### Estado de implementación
+## Estado de implementación
 Esta funcionalidad se desarrolla actualmente en varias ramas dentro del repositorio. La rama principal de la feature es:
 `feature/learn-guide/ui`
 
